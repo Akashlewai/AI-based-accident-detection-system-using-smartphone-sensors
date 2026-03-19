@@ -1,0 +1,39 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS
+node_modules
+target/
+build/
+dist/
+out/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+*.log
+logs/
+
+# Dependency directories (use language-specific .gitignore)
+# See backend/, ml/, mobile/ for specific exclusions

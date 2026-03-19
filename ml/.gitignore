@@ -1,0 +1,43 @@
+# ML Model files (too large to commit)
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+*.model
+*.weights
+*.bin
+
+# Datasets (typically large and generated)
+*.csv
+!feature_columns.txt
+*.parquet
+
+# Generated outputs only (not config files)
+*.png
+*.jpg
+*.jpeg
+regional_accident_data.json
+region_summary.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
